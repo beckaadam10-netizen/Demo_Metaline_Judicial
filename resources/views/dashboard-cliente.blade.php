@@ -51,7 +51,7 @@
     <div class="bg-white rounded-xl shadow-sm">
         <div class="flex items-center justify-between p-5 border-b">
             <h3 class="font-semibold text-gray-700">
-                <i class="fas fa-file-circle-check text-cyan-600 mr-2"></i>
+                <i class="fas fa-file-circle-check text-brand-600 mr-2"></i>
                 MIS TRAMITES Y EXPEDIENTES ({{ $tramites->count() }})
             </h3>
         </div>

@@ -9,7 +9,7 @@
 
     <button type="button" onclick="toggleParametro('tramite')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-cyan-100 text-cyan-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-file-circle-check"></i>
         </div>
         <div>
@@ -20,7 +20,7 @@
 
     <button type="button" onclick="toggleParametro('institucion')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-building-columns"></i>
         </div>
         <div>
@@ -42,7 +42,7 @@
 
     <button type="button" onclick="toggleParametro('documento')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-file-alt"></i>
         </div>
         <div>
@@ -53,7 +53,7 @@
 
     <button type="button" onclick="toggleParametro('actuacion')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-green-100 text-green-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-list-check"></i>
         </div>
         <div>
@@ -64,7 +64,7 @@
 
     <button type="button" onclick="toggleParametro('gasto')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-coins"></i>
         </div>
         <div>
@@ -75,7 +75,7 @@
 
     <button type="button" onclick="toggleParametro('estado-expediente')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-folder-open"></i>
         </div>
         <div>

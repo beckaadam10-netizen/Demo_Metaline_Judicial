@@ -27,7 +27,7 @@
         <p>"Crear respaldo" descarga un <strong>.zip</strong> con dos carpetas:</p>
         <div class="grid sm:grid-cols-2 gap-3">
             <div class="border rounded-lg p-3">
-                <p class="font-semibold text-gray-800"><i class="fas fa-folder-open text-amber-600 mr-1"></i> DOCUMENTOS</p>
+                <p class="font-semibold text-gray-800"><i class="fas fa-folder-open text-brand-600 mr-1"></i> DOCUMENTOS</p>
                 <p class="text-xs mt-1">
                     Carpetas <strong>EXPEDIENTES</strong> y <strong>TRAMITES</strong>, con una carpeta por caso
                     (<em>Cliente - N° de expediente</em>) y adentro sus documentos y adjuntos, con la fecha y el título como nombre.
@@ -54,7 +54,7 @@
     {{-- Google Drive --}}
     <div class="bg-white rounded-xl shadow-sm p-5 text-sm text-gray-600 space-y-3">
         <div class="flex items-center justify-between flex-wrap gap-2">
-            <h3 class="font-semibold text-gray-700"><i class="fab fa-google-drive text-green-600 mr-2"></i> Google Drive</h3>
+            <h3 class="font-semibold text-gray-700"><i class="fab fa-google-drive text-brand-600 mr-2"></i> Google Drive</h3>
             @if($drive['configurado'])
             <form method="POST" action="{{ route('respaldos.drive.probar') }}">
                 @csrf

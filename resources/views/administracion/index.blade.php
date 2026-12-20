@@ -20,7 +20,7 @@
 
     <button type="button" onclick="toggleAdmin('roles')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-user-shield"></i>
         </div>
         <div>
@@ -31,7 +31,7 @@
 
     <button type="button" onclick="toggleAdmin('permisos')"
             class="text-left bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4 w-full">
-        <div class="w-12 h-12 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-xl">
+        <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl">
             <i class="fas fa-key"></i>
         </div>
         <div>

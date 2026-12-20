@@ -23,7 +23,7 @@
 @if($tienePropios)
 <div class="flex items-center gap-3 mb-4">
     <h2 class="text-lg font-semibold text-gray-800 flex items-center gap-2 whitespace-nowrap">
-        <i class="fas fa-coins text-amber-600"></i> Mis gastos
+        <i class="fas fa-coins text-brand-600"></i> Mis gastos
     </h2>
     <div class="flex-1 border-t border-gray-200"></div>
 </div>
@@ -32,7 +32,7 @@
     <p class="text-sm text-gray-500 mb-3">Mis gastos registrados — {{ auth()->user()->name }}</p>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div class="flex items-center gap-4">
-            <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
                 <i class="fas fa-coins"></i>
             </div>
             <div>
@@ -149,7 +149,7 @@
 
 <div class="flex items-center gap-3 mt-8 mb-4">
     <h2 class="text-lg font-semibold text-gray-800 flex items-center gap-2 whitespace-nowrap">
-        <i class="fas fa-file-pdf text-red-700"></i> Reportes en PDF
+        <i class="fas fa-file-pdf text-brand-600"></i> Reportes en PDF
     </h2>
     <div class="flex-1 border-t border-gray-200"></div>
 </div>
@@ -189,7 +189,7 @@
 <div class="bg-white rounded-xl shadow-sm overflow-hidden mt-6">
     <div class="p-5 border-b">
         <h3 class="font-semibold text-gray-700">
-            <i class="fas fa-clock-rotate-left text-orange-500 mr-2"></i>
+            <i class="fas fa-clock-rotate-left text-brand-600 mr-2"></i>
             Pendientes de revisar ({{ $periodosPendientes->count() }})
         </h3>
     </div>
@@ -320,7 +320,7 @@
 <div class="bg-white rounded-xl shadow-sm overflow-hidden mt-6">
     <div class="p-5 border-b flex items-center justify-between flex-wrap gap-2">
         <h3 class="font-semibold text-gray-700">
-            <i class="fas fa-check-double text-green-600 mr-2"></i>
+            <i class="fas fa-check-double text-brand-600 mr-2"></i>
             Revisados ({{ $periodosRevisados->count() }})
         </h3>
         @if($puedeAdministrar)
@@ -437,7 +437,7 @@
             <div class="relative bg-white rounded-xl shadow-lg w-full max-w-2xl max-h-[90vh] overflow-y-auto">
                 <div class="flex items-center justify-between px-6 py-4 border-b sticky top-0 bg-white rounded-t-xl">
                     <h3 class="font-semibold text-gray-800 text-lg">
-                        <i class="fas fa-calendar-days text-amber-600 mr-2"></i> Corregir período — {{ $periodo->usuario?->name }}
+                        <i class="fas fa-calendar-days text-brand-600 mr-2"></i> Corregir período — {{ $periodo->usuario?->name }}
                     </h3>
                     <button type="button" onclick="cerrarModal('modal-corregir-periodo-{{ $periodo->id }}')" class="text-gray-400 hover:text-gray-600">
                         <i class="fas fa-times text-lg"></i>

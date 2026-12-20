@@ -2,7 +2,7 @@
 <div class="bg-white rounded-xl shadow-sm">
     <div class="flex items-center justify-between p-5 border-b">
         <h3 class="font-semibold text-gray-700 flex items-center gap-2">
-            <i class="fas fa-list-check text-green-600 mr-2"></i>
+            <i class="fas fa-list-check text-brand-600 mr-2"></i>
             Seguimiento ({{ $seguimientos->count() }})
             @if($seguimientos->count() > 2)
                 <button type="button" onclick="abrirModal('modal-actuaciones-todas')" class="text-gray-400 hover:text-brand-700" title="Ver todo el seguimiento">
@@ -79,7 +79,7 @@
         <div class="relative bg-white rounded-xl shadow-lg w-full max-w-lg max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between px-6 py-4 border-b sticky top-0 bg-white rounded-t-xl">
                 <h3 class="font-semibold text-gray-800 text-lg">
-                    <i class="fas fa-list-check text-green-600 mr-2"></i>
+                    <i class="fas fa-list-check text-brand-600 mr-2"></i>
                     Todo el seguimiento ({{ $seguimientos->count() }})
                 </h3>
                 <button type="button" onclick="cerrarModal('modal-actuaciones-todas')" class="text-gray-400 hover:text-gray-600">

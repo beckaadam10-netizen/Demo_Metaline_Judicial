@@ -21,7 +21,7 @@
 <div class="bg-white rounded-xl shadow-sm p-5 mb-6">
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-5">
         <div class="flex items-center gap-4">
-            <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
                 <i class="fas fa-coins"></i>
             </div>
             <div>
@@ -30,7 +30,7 @@
             </div>
         </div>
         <div class="flex items-center gap-4">
-            <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl flex-shrink-0">
                 <i class="fas fa-hand-holding-dollar"></i>
             </div>
             <div>

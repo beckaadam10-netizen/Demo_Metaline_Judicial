@@ -86,7 +86,7 @@
                 @forelse($item->documentos as $doc)
                 @php($esDocumentoSuelto = $doc instanceof \App\Models\Documento)
                 <div class="px-5 py-3 hover:bg-gray-50 flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center flex-shrink-0">
                         <i class="fas {{ $doc->icono_archivo }}"></i>
                     </div>
                     <div class="flex-1 min-w-0">

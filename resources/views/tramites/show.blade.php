@@ -154,7 +154,7 @@
                 @forelse($documentos as $doc)
                 @php $esDocumentoSuelto = $doc instanceof \App\Models\Documento; @endphp
                 <div class="px-5 py-3 hover:bg-gray-50 flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center flex-shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center flex-shrink-0">
                         <i class="fas {{ $doc->icono_archivo }}"></i>
                     </div>
                     <div class="flex-1 min-w-0">
@@ -691,7 +691,7 @@
                                     <a href="{{ route('tramites.items-cobro.pdf', $tramite) }}?{{ http_build_query(['gastos' => $gastosPendientes->pluck('id')->all()]) }}"
                                        target="_blank"
                                        class="text-xs text-gray-600 hover:text-brand-700 flex items-center gap-1.5 border border-gray-300 rounded-lg px-3 py-1.5 hover:bg-gray-50">
-                                        <i class="fas fa-file-pdf text-red-500"></i> Generar PDF del detalle
+                                        <i class="fas fa-file-pdf text-brand-600"></i> Generar PDF del detalle
                                     </a>
                                 </div>
                             </div>
@@ -751,7 +751,7 @@
         <div class="relative bg-white rounded-xl shadow-lg w-full max-w-lg max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between px-6 py-4 border-b sticky top-0 bg-white rounded-t-xl">
                 <h3 class="font-semibold text-gray-800 text-lg">
-                    <i class="fas fa-coins text-amber-600 mr-2"></i>
+                    <i class="fas fa-coins text-brand-600 mr-2"></i>
                     Todos los gastos ({{ $tramite->gastos->count() }})
                 </h3>
                 <button type="button" onclick="cerrarModal('modal-gastos-todos')" class="text-gray-400 hover:text-gray-600">
@@ -882,7 +882,7 @@
         <div class="relative bg-white rounded-xl shadow-lg w-full max-w-lg max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between px-6 py-4 border-b sticky top-0 bg-white rounded-t-xl">
                 <h3 class="font-semibold text-gray-800 text-lg">
-                    <i class="fas fa-hand-holding-dollar text-emerald-600 mr-2"></i>
+                    <i class="fas fa-hand-holding-dollar text-brand-600 mr-2"></i>
                     Todos los cobros ({{ $tramite->cobros->count() }})
                 </h3>
                 <div class="flex items-center gap-3">

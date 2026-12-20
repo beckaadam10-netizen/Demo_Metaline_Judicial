@@ -100,12 +100,12 @@
         {{-- Documento adjunto --}}
         <div class="bg-white rounded-xl shadow-sm p-6">
             <h3 class="font-semibold text-gray-700 mb-3">
-                <i class="fas fa-paperclip text-amber-600 mr-2"></i> Documento adjunto
+                <i class="fas fa-paperclip text-brand-600 mr-2"></i> Documento adjunto
             </h3>
 
             @if($seguimiento->archivo_adjunto)
                 <div class="flex items-center gap-4 border rounded-lg p-4">
-                    <div class="w-12 h-12 rounded-lg bg-amber-100 text-amber-600 flex items-center justify-center text-xl flex-shrink-0">
+                    <div class="w-12 h-12 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xl flex-shrink-0">
                         <i class="fas {{ $seguimiento->icono_archivo }}"></i>
                     </div>
                     <div class="flex-1 min-w-0">
@@ -171,7 +171,7 @@
         @if($seguimiento->gastos->isNotEmpty())
         <div class="bg-white rounded-xl shadow-sm p-5">
             <h3 class="font-semibold text-gray-700 mb-3">
-                <i class="fas fa-coins text-amber-600 mr-2"></i> Resumen de gastos
+                <i class="fas fa-coins text-brand-600 mr-2"></i> Resumen de gastos
             </h3>
             <ul class="space-y-2 text-sm">
                 @foreach($seguimiento->gastos as $g)

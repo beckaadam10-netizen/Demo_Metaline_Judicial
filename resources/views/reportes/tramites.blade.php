@@ -20,7 +20,7 @@
 
 <div class="grid grid-cols-3 md:grid-cols-5 gap-4 mb-6">
     <div class="bg-white rounded-xl shadow-sm p-4 flex items-center gap-3">
-        <div class="w-10 h-10 bg-cyan-100 text-cyan-600 rounded-lg flex items-center justify-center text-base flex-shrink-0">
+        <div class="w-10 h-10 bg-brand-100 text-brand-700 rounded-lg flex items-center justify-center text-base flex-shrink-0">
             <i class="fas fa-file-circle-check"></i>
         </div>
         <div>

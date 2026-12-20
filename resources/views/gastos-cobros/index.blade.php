@@ -25,7 +25,7 @@
         <div class="absolute inset-y-0 left-0 w-1 bg-amber-500"></div>
         <div class="flex items-center justify-between mb-3">
             <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Total gastado</p>
-            <div class="w-9 h-9 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center text-sm">
+            <div class="w-9 h-9 bg-brand-100 text-brand-700 rounded-lg flex items-center justify-center text-sm">
                 <i class="fas fa-coins"></i>
             </div>
         </div>
@@ -37,7 +37,7 @@
         <div class="absolute inset-y-0 left-0 w-1 bg-emerald-500"></div>
         <div class="flex items-center justify-between mb-3">
             <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Total cobrado</p>
-            <div class="w-9 h-9 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center text-sm">
+            <div class="w-9 h-9 bg-brand-100 text-brand-700 rounded-lg flex items-center justify-center text-sm">
                 <i class="fas fa-hand-holding-dollar"></i>
             </div>
         </div>
@@ -445,7 +445,7 @@
                     <div class="flex justify-end mt-2">
                         <a href="{{ route($item->tipo_registro . 's.cobros.pdf', $item) }}" target="_blank"
                            class="text-xs text-gray-600 hover:text-brand-700 flex items-center gap-1.5 border border-gray-300 rounded-lg px-3 py-1.5 hover:bg-gray-50">
-                            <i class="fas fa-file-pdf text-red-500"></i> PDF de todo el historial
+                            <i class="fas fa-file-pdf text-brand-600"></i> PDF de todo el historial
                         </a>
                     </div>
                 </div>
@@ -516,7 +516,7 @@
                                 <a href="{{ route($item->tipo_registro . 's.items-cobro.pdf', $item) }}?{{ http_build_query(['gastos' => $gastosPendientes->pluck('id')->all()]) }}"
                                    target="_blank"
                                    class="text-xs text-gray-600 hover:text-brand-700 flex items-center gap-1.5 border border-gray-300 rounded-lg px-3 py-1.5 hover:bg-gray-50">
-                                    <i class="fas fa-file-pdf text-red-500"></i> Generar PDF del detalle
+                                    <i class="fas fa-file-pdf text-brand-600"></i> Generar PDF del detalle
                                 </a>
                             </div>
                         </div>

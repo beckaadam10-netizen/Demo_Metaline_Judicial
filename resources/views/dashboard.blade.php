@@ -17,7 +17,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-folder-open"></i>
         </div>
         <div>
@@ -26,7 +26,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-file-circle-check"></i>
         </div>
         <div>
@@ -35,11 +35,11 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 {{ $stats['audiencias_programadas'] > 0 ? 'bg-purple-100 text-purple-600' : 'bg-gray-100 text-gray-500' }} rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 {{ $stats['audiencias_programadas'] > 0 ? 'bg-brand-100 text-brand-700' : 'bg-gray-100 text-gray-500' }} rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-gavel"></i>
         </div>
         <div>
-            <p class="text-2xl font-bold {{ $stats['audiencias_programadas'] > 0 ? 'text-purple-600' : 'text-gray-800' }}">{{ $stats['audiencias_programadas'] }}</p>
+            <p class="text-2xl font-bold {{ $stats['audiencias_programadas'] > 0 ? 'text-brand-600' : 'text-gray-800' }}">{{ $stats['audiencias_programadas'] }}</p>
             <p class="text-sm text-gray-500">Audiencias programadas</p>
         </div>
     </div>
@@ -100,7 +100,7 @@
         </div>
         <div class="p-5 space-y-4">
             <div class="flex items-center gap-4">
-                <div class="w-11 h-11 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
+                <div class="w-11 h-11 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
                     <i class="fas fa-coins"></i>
                 </div>
                 <div>
@@ -109,7 +109,7 @@
                 </div>
             </div>
             <div class="flex items-center gap-4">
-                <div class="w-11 h-11 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
+                <div class="w-11 h-11 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-lg flex-shrink-0">
                     <i class="fas fa-hand-holding-dollar"></i>
                 </div>
                 <div>
@@ -137,7 +137,7 @@
     <div class="bg-white rounded-xl shadow-sm">
         <div class="p-5 border-b flex items-center justify-between">
             <h3 class="font-semibold text-gray-700">
-                <i class="fas fa-file-invoice-dollar text-red-600 mr-2"></i> Clientes con más deuda por cobrar
+                <i class="fas fa-file-invoice-dollar text-brand-600 mr-2"></i> Clientes con más deuda por cobrar
             </h3>
             @if(auth()->user()->puede('reportes'))
             <a href="{{ route('reportes.clientes') }}" class="text-xs text-brand-700 hover:underline">Ver todos</a>
@@ -185,7 +185,7 @@
         <div class="p-5 border-b flex items-center justify-between">
             <div>
                 <h3 class="font-semibold text-gray-700">
-                    <i class="fas fa-user-graduate text-indigo-600 mr-2"></i> Gastos de pasantes en seguimientos
+                    <i class="fas fa-user-graduate text-brand-600 mr-2"></i> Gastos de pasantes en seguimientos
                 </h3>
                 <p class="text-xs text-gray-400 mt-0.5">Pendiente de rendir: vuelve a 0 cuando el pasante genera su reporte.</p>
             </div>

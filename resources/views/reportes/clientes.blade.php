@@ -16,7 +16,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-user-check"></i>
         </div>
         <div>
@@ -25,7 +25,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-user"></i>
         </div>
         <div>
@@ -34,7 +34,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-building"></i>
         </div>
         <div>

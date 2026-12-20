@@ -255,7 +255,7 @@
             @if($registro->modelo->saldo_pendiente > 0)
             <div class="mt-6 pt-5 border-t border-gray-100">
                 <h4 class="text-sm font-semibold text-gray-700 mb-2">
-                    <i class="fas fa-file-invoice-dollar text-amber-600 mr-1"></i> Saldo pendiente
+                    <i class="fas fa-file-invoice-dollar text-brand-600 mr-1"></i> Saldo pendiente
                 </h4>
                 <ul class="space-y-1 text-sm">
                     @foreach($pendientesPorActuacion as $actuacion => $monto)
@@ -285,14 +285,14 @@
                 <p class="text-xs text-gray-500">Mirá en qué etapa está tu trámite o expediente, actualizado por el estudio.</p>
             </div>
             <div class="bg-white rounded-xl shadow-sm p-5 border border-gray-100">
-                <div class="w-11 h-11 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-lg mb-3">
+                <div class="w-11 h-11 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-lg mb-3">
                     <i class="fas fa-list-check"></i>
                 </div>
                 <h4 class="font-semibold text-gray-800 text-sm mb-1">Actuaciones al día</h4>
                 <p class="text-xs text-gray-500">Consultá cada actuación registrada, con fecha y responsable.</p>
             </div>
             <div class="bg-white rounded-xl shadow-sm p-5 border border-gray-100">
-                <div class="w-11 h-11 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg mb-3">
+                <div class="w-11 h-11 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-lg mb-3">
                     <i class="fas fa-file-invoice-dollar"></i>
                 </div>
                 <h4 class="font-semibold text-gray-800 text-sm mb-1">Gastos y documentos</h4>

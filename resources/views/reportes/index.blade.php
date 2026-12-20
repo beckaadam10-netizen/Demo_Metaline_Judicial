@@ -16,7 +16,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-folder-open"></i>
         </div>
         <div>
@@ -25,7 +25,7 @@
         </div>
     </div>
     <div class="bg-white rounded-xl shadow-sm p-5 flex items-center gap-4">
-        <div class="w-12 h-12 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center text-xl">
+        <div class="w-12 h-12 bg-brand-100 text-brand-700 rounded-xl flex items-center justify-center text-xl">
             <i class="fas fa-file-circle-check"></i>
         </div>
         <div>
@@ -61,7 +61,7 @@
 
     <a href="{{ route('reportes.expedientes') }}"
        class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4">
-        <div class="w-14 h-14 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl">
+        <div class="w-14 h-14 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-2xl">
             <i class="fas fa-folder-open"></i>
         </div>
         <div>
@@ -72,7 +72,7 @@
 
     <a href="{{ route('reportes.tramites') }}"
        class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4">
-        <div class="w-14 h-14 rounded-lg bg-cyan-100 text-cyan-700 flex items-center justify-center text-2xl">
+        <div class="w-14 h-14 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-2xl">
             <i class="fas fa-file-circle-check"></i>
         </div>
         <div>
@@ -83,7 +83,7 @@
 
     <a href="{{ route('reportes.gastos-cobros') }}"
        class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4">
-        <div class="w-14 h-14 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-2xl">
+        <div class="w-14 h-14 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-2xl">
             <i class="fas fa-hand-holding-dollar"></i>
         </div>
         <div>
@@ -95,7 +95,7 @@
     @if(auth()->user()->puede('reportes', 'pasantes'))
     <a href="{{ route('reportes.pasantes') }}"
        class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition flex items-center gap-4">
-        <div class="w-14 h-14 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl">
+        <div class="w-14 h-14 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-2xl">
             <i class="fas fa-user-graduate"></i>
         </div>
         <div>

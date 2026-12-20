@@ -21,7 +21,7 @@
 
 <div class="grid grid-cols-4 md:grid-cols-7 gap-4 mb-6">
     <div class="bg-white rounded-xl shadow-sm p-4 flex items-center gap-3">
-        <div class="w-10 h-10 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-base flex-shrink-0">
+        <div class="w-10 h-10 bg-brand-100 text-brand-700 rounded-lg flex items-center justify-center text-base flex-shrink-0">
             <i class="fas fa-folder-open"></i>
         </div>
         <div>
