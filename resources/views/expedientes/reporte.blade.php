@@ -183,7 +183,7 @@
     <table class="encabezado">
         <tr>
             <td class="logo">
-                <img src="{{ $esPdf ? public_path('imagen/logo-icono.png') : asset('imagen/logo-icono.png') }}">
+                <img src="{{ $esPdf ? public_path('imagen/logo-icono.png') : asset('imagen/logo-icono.png').'?v=2' }}">
             </td>
             <td>
                 <h1>Estudio Jurídico</h1>

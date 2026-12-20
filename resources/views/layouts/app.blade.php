@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Estudio Jurídico') | Sistema de Gestión</title>
-    <link rel="icon" href="{{ asset('imagen/logo.png') }}">
+    <link rel="icon" href="{{ asset('imagen/logo.png').'?v=2' }}">
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -113,7 +113,7 @@
         fixed inset-y-0 left-0 z-40 -translate-x-full transition-transform duration-200 ease-in-out
         lg:translate-x-0 lg:static">
         <div class="p-5 border-b border-brand-800 flex items-center gap-3">
-            <img src="{{ asset('imagen/logo-icono.png') }}" alt="" class="h-11 w-11 object-contain flex-shrink-0 bg-white rounded-lg p-1">
+            <img src="{{ asset('imagen/logo-icono.png').'?v=2' }}" alt="" class="h-11 w-11 object-contain flex-shrink-0 bg-white rounded-lg p-1">
             <div class="min-w-0">
                 <h1 class="text-base font-bold leading-tight">
                     <span class="text-white">Metaline Legal</span>

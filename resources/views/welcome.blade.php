@@ -39,7 +39,7 @@
     <header class="bg-brand-900 text-white relative z-10">
         <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
             <div class="flex items-center gap-3">
-                <img src="{{ asset('imagen/logo-icono.png') }}" alt="" class="h-10 bg-white rounded-lg p-1.5">
+                <img src="{{ asset('imagen/logo-icono.png').'?v=2' }}" alt="" class="h-10 bg-white rounded-lg p-1.5">
                 <h1 class="text-lg font-bold leading-tight">
                     <span class="text-white">Metaline Legal</span>
                 </h1>
@@ -52,7 +52,7 @@
 
     {{-- Hero --}}
     <div class="hero-pattern pt-14 pb-28 px-6 text-center">
-        <img src="{{ asset('imagen/logo-icono.png') }}" alt="" class="h-16 mx-auto bg-white rounded-xl p-2.5 mb-3">
+        <img src="{{ asset('imagen/logo-icono.png').'?v=2' }}" alt="" class="h-16 mx-auto bg-white rounded-xl p-2.5 mb-3">
         <p class="text-lg font-semibold">
             <span class="text-white">Metaline Legal</span>
         </p>

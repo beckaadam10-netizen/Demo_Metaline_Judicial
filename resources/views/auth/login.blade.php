@@ -12,7 +12,7 @@
                         '@id' => $sitio.'#organizacion',
                         'name' => 'Metaline Legal',
                         'url' => $sitio,
-                        'logo' => asset('imagen/logo-icono.png'),
+                        'logo' => asset('imagen/logo-icono.png').'?v=2',
                     ],
                     [
                         '@type' => 'WebSite',

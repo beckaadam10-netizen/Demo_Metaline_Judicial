@@ -7,7 +7,7 @@
 
         <title>{{ config('app.name', 'Laravel') }}</title>
         @stack('head')
-        <link rel="icon" href="{{ asset('imagen/logo.png') }}">
+        <link rel="icon" href="{{ asset('imagen/logo.png').'?v=2' }}">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -23,7 +23,7 @@
     <body class="font-sans text-gray-900 antialiased">
         <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gradient-to-b from-brand-600 to-brand-900">
             <div class="text-center">
-                <img src="{{ asset('imagen/logo-icono.png') }}" alt="" class="h-16 mx-auto bg-white rounded-xl p-2.5">
+                <img src="{{ asset('imagen/logo-icono.png').'?v=2' }}" alt="" class="h-16 mx-auto bg-white rounded-xl p-2.5">
                 <h1 class="font-marca mt-2 text-2xl font-bold">
                     <span class="text-white">Metaline Legal</span>
                 </h1>
