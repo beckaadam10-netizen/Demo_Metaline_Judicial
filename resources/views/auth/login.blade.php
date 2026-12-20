@@ -1,4 +1,43 @@
 <x-guest-layout>
+    {{-- Es la portada pública del sitio: descripción y datos estructurados para buscadores y agentes de IA. --}}
+    @push('head')
+        @php
+            $descripcion = 'Seguimiento de trámites y expedientes de Metaline Legal: consultá el avance de tu caso, las actuaciones registradas y el estado de cuenta.';
+            $sitio = url('/');
+            $datosEstructurados = [
+                '@context' => 'https://schema.org',
+                '@graph' => [
+                    [
+                        '@type' => 'Organization',
+                        '@id' => $sitio.'#organizacion',
+                        'name' => 'Metaline Legal',
+                        'url' => $sitio,
+                        'logo' => asset('imagen/logo-icono.png'),
+                    ],
+                    [
+                        '@type' => 'WebSite',
+                        'name' => 'Metaline Legal',
+                        'url' => $sitio,
+                        'inLanguage' => 'es',
+                        'publisher' => ['@id' => $sitio.'#organizacion'],
+                    ],
+                    [
+                        '@type' => 'WebApplication',
+                        'name' => 'Seguimiento de trámites y expedientes',
+                        'url' => route('rastreo.index'),
+                        'description' => $descripcion,
+                        'applicationCategory' => 'BusinessApplication',
+                        'operatingSystem' => 'Web',
+                        'provider' => ['@id' => $sitio.'#organizacion'],
+                    ],
+                ],
+            ];
+        @endphp
+        <meta name="description" content="{{ $descripcion }}">
+        <link rel="canonical" href="{{ route('login') }}">
+        <script type="application/ld+json">{!! json_encode($datosEstructurados, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}</script>
+    @endpush
+
     <!-- Session Status -->
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
