@@ -5,7 +5,7 @@
 
 @section('header-actions')
     <a href="{{ route('gastos-cobros.pdf', request()->query()) }}"
-       class="bg-red-700 hover:bg-red-800 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2">
+       class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2">
         <i class="fas fa-file-pdf"></i> Generar PDF
     </a>
 @endsection
@@ -340,7 +340,7 @@
                 </div>
 
                 <div class="flex gap-3 pt-2">
-                    <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-2 rounded-lg font-medium">
+                    <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                         <i class="fas fa-save mr-1"></i> Guardar Gasto
                     </button>
                     <button type="button" onclick="cerrarModal('modal-gasto-nuevo-{{ $item->tipo_registro }}-{{ $item->id }}')"
@@ -547,7 +547,7 @@
                 </div>
 
                 <div class="flex flex-wrap gap-3 pt-2">
-                    <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-medium">
+                    <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                         <i class="fas fa-hand-holding-dollar mr-1"></i> Registrar Cobro
                     </button>
                     @if($item->cliente->telefono_whatsapp)

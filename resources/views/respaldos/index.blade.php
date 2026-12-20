@@ -136,7 +136,7 @@ GOOGLE_DRIVE_CLAVE=la misma clave del paso 2</pre>
                     @php $enDrive = $drive['registro'][$r->nombre] ?? null; @endphp
                     <td class="px-4 py-3 text-xs whitespace-nowrap">
                         @if(($enDrive['estado'] ?? null) === 'subido')
-                            <a href="{{ $enDrive['link'] }}" target="_blank" class="text-green-700 hover:underline"><i class="fas fa-circle-check"></i> Ver en Drive</a>
+                            <a href="{{ $enDrive['link'] }}" target="_blank" class="text-brand-700 hover:underline"><i class="fas fa-circle-check"></i> Ver en Drive</a>
                         @else
                             @if($enDrive)
                             <span class="text-red-600 block max-w-[16rem] truncate" title="{{ $enDrive['error'] ?? '' }}"><i class="fas fa-circle-exclamation"></i> Falló: {{ $enDrive['error'] ?? '' }}</span>

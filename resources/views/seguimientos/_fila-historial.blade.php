@@ -59,7 +59,7 @@
                 @if(auth()->user()->puede('seguimientos', 'revisar'))
                 <form method="POST" action="{{ route('seguimientos.revisado', $seg) }}">
                     @csrf @method('PATCH')
-                    <button type="submit" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1">
+                    <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-3 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1">
                         <i class="fas fa-check"></i> Revisado
                     </button>
                 </form>

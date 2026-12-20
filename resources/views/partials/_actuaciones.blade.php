@@ -11,7 +11,7 @@
             @endif
         </h3>
         @if(auth()->user()->puede('seguimientos', 'crear'))
-        <button type="button" onclick="abrirModal('modal-seguimiento-nuevo')" class="text-xs text-green-600 hover:underline">+ Nuevo Seguimiento</button>
+        <button type="button" onclick="abrirModal('modal-seguimiento-nuevo')" class="text-xs text-brand-700 hover:underline">+ Nuevo Seguimiento</button>
         @endif
     </div>
     <div class="divide-y divide-gray-100">
@@ -44,7 +44,7 @@
                     @if($seg->requiere_respuesta && !$seg->respondido)
                         <form method="POST" action="{{ route('seguimientos.responder', $seg) }}">
                             @csrf @method('PATCH')
-                            <button class="text-green-600 hover:underline">Responder</button>
+                            <button class="text-brand-700 hover:underline">Responder</button>
                         </form>
                     @endif
                 @endif
@@ -107,7 +107,7 @@
                         @if($seg->requiere_respuesta && !$seg->respondido)
                             <form method="POST" action="{{ route('seguimientos.responder', $seg) }}">
                                 @csrf @method('PATCH')
-                                <button class="text-green-600 hover:underline">Responder</button>
+                                <button class="text-brand-700 hover:underline">Responder</button>
                             </form>
                         @endif
                         <a href="{{ route('seguimientos.show', $seg) }}" class="text-gray-400 hover:text-brand-700" title="Ver">

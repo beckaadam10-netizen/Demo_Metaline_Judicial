@@ -10,13 +10,13 @@
     </a>
     @if(auth()->user()->puede('seguimientos', 'crear'))
     <button type="button" onclick="abrirModal('modal-seguimiento-nuevo')"
-       class="bg-green-600 hover:bg-green-700 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-2">
+       class="bg-brand-600 hover:bg-brand-700 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-2">
         <i class="fas fa-plus"></i> Seguimiento
     </button>
     @endif
     @if(auth()->user()->puede('gastos_cobros', 'crear') || auth()->user()->puede('gastos_cobros', 'cobrar'))
     <button type="button" onclick="abrirModal('modal-gasto-cobro-nuevo')"
-       class="bg-amber-600 hover:bg-amber-700 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-2">
+       class="bg-brand-600 hover:bg-brand-700 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-2">
         <i class="fas fa-coins"></i> Gasto / Cobro
     </button>
     @endif
@@ -144,7 +144,7 @@
                     @endif
                     @if(auth()->user()->puede('documentos', 'crear'))
                     <button type="button" onclick="abrirModal('modal-documento-nuevo')"
-                            class="text-xs text-green-600 hover:underline font-medium flex items-center gap-1">
+                            class="text-xs text-brand-700 hover:underline font-medium flex items-center gap-1">
                         <i class="fas fa-plus"></i> Nuevo documento
                     </button>
                     @endif
@@ -504,7 +504,7 @@
             @if($puedeGestionarGastos && $puedeCobrar)
             <div class="px-6 pt-4">
                 <div class="flex gap-2">
-                    <button type="button" data-tab="gasto" class="tab-principal-btn flex-1 px-3 py-2 rounded-lg text-sm font-medium border border-amber-600 bg-amber-600 text-white">
+                    <button type="button" data-tab="gasto" class="tab-principal-btn flex-1 px-3 py-2 rounded-lg text-sm font-medium border border-brand-600 bg-brand-600 text-white">
                         <i class="fas fa-coins mr-1"></i> Gasto
                     </button>
                     <button type="button" data-tab="cobro" class="tab-principal-btn flex-1 px-3 py-2 rounded-lg text-sm font-medium border border-gray-300 text-gray-700">
@@ -525,7 +525,7 @@
                     @if($tramite->gastos->isNotEmpty())
                     <div class="flex justify-end -mb-2">
                         <button type="button" onclick="abrirModal('modal-gastos-todos')"
-                           class="text-xs text-amber-600 hover:underline font-medium flex items-center gap-1">
+                           class="text-xs text-brand-700 hover:underline font-medium flex items-center gap-1">
                             <i class="fas fa-clock-rotate-left"></i> Historial de gastos
                         </button>
                     </div>
@@ -574,7 +574,7 @@
                     </div>
 
                     <div class="flex gap-3 pt-2">
-                        <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-2 rounded-lg font-medium">
+                        <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                             <i class="fas fa-save mr-1"></i> Guardar Gasto
                         </button>
                         <button type="button" onclick="cerrarModal('modal-gasto-cobro-nuevo')"
@@ -724,7 +724,7 @@
                     </div>
 
                     <div class="flex flex-wrap gap-3 pt-2">
-                        <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-medium">
+                        <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                             <i class="fas fa-hand-holding-dollar mr-1"></i> Registrar Cobro
                         </button>
                         <button type="button" onclick="enviarInformeCobroWhatsapp()"
@@ -861,7 +861,7 @@
                 </div>
 
                 <div class="flex gap-3 pt-2">
-                    <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-2 rounded-lg font-medium">
+                    <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                         <i class="fas fa-save mr-1"></i> Guardar cambios
                     </button>
                     <button type="button" onclick="cerrarModal('modal-gasto-editar-{{ $gasto->id }}')"
@@ -1062,10 +1062,8 @@
 
         document.querySelectorAll('.tab-principal-btn').forEach(function (btn) {
             const activo = btn.dataset.tab === tab;
-            btn.classList.toggle('bg-amber-600', activo && tab === 'gasto');
-            btn.classList.toggle('border-amber-600', activo && tab === 'gasto');
-            btn.classList.toggle('bg-emerald-600', activo && tab === 'cobro');
-            btn.classList.toggle('border-emerald-600', activo && tab === 'cobro');
+            btn.classList.toggle('bg-brand-600', activo);
+            btn.classList.toggle('border-brand-600', activo);
             btn.classList.toggle('text-white', activo);
             btn.classList.toggle('border-gray-300', !activo);
             btn.classList.toggle('text-gray-700', !activo);

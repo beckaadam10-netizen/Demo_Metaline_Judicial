@@ -10,7 +10,7 @@
     <div class="flex items-center gap-2">
         <a href="{{ route('reportes.pasantes.pdf', array_filter(request()->only('tipo_gasto_id', 'desde'))) }}"
            onclick="setTimeout(() => location.reload(), 1000)"
-           class="bg-red-700 hover:bg-red-800 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2"
+           class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2"
            title="El PDF cubre hasta hoy: ese período queda bloqueado y no se puede volver a generar.">
             <i class="fas fa-file-pdf"></i> Descargar PDF
         </a>
@@ -249,7 +249,7 @@
                     @if($puedeAdministrar)
                     @if($periodo->corregible)
                     <button type="button" onclick="abrirModal('modal-corregir-periodo-{{ $periodo->id }}')"
-                            class="text-xs text-amber-700 hover:underline font-medium mr-3">
+                            class="text-xs text-brand-700 hover:underline font-medium mr-3">
                         <i class="fas fa-calendar-days"></i> Corregir período
                     </button>
                     @endif
@@ -259,7 +259,7 @@
                     </a>
                     <form method="POST" action="{{ route('reportes.pasantes.revisado', $periodo) }}" class="inline">
                         @csrf @method('PATCH')
-                        <button type="submit" class="text-xs text-green-600 hover:text-green-800 font-medium">
+                        <button type="submit" class="text-xs text-brand-700 hover:text-brand-900 font-medium">
                             <i class="fas fa-check"></i> Marcar revisado
                         </button>
                     </form>
@@ -392,7 +392,7 @@
                     @if($puedeAdministrar)
                     @if($periodo->corregible)
                     <button type="button" onclick="abrirModal('modal-corregir-periodo-{{ $periodo->id }}')"
-                            class="text-xs text-amber-700 hover:underline font-medium mr-3">
+                            class="text-xs text-brand-700 hover:underline font-medium mr-3">
                         <i class="fas fa-calendar-days"></i> Corregir período
                     </button>
                     @endif
@@ -514,7 +514,7 @@
 
                         <div class="flex justify-end gap-2 pt-2">
                             <button type="button" onclick="cerrarModal('modal-corregir-periodo-{{ $periodo->id }}')" class="text-sm text-gray-600 px-3 py-2">Cancelar</button>
-                            <button type="submit" class="text-sm bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-lg font-medium"
+                            <button type="submit" class="text-sm bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium"
                                     onclick="return confirm('¿Corregir el período de este PDF? Queda registrado quién lo corrigió.')">Guardar corrección</button>
                         </div>
                     </form>

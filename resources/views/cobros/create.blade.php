@@ -109,7 +109,7 @@
         </div>
 
         <div class="flex gap-3">
-            <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-medium">
+            <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                 <i class="fas fa-hand-holding-dollar mr-1"></i> Registrar Cobro
             </button>
             <a href="{{ route('tramites.show', $tramite) }}" class="text-gray-600 hover:text-gray-800 px-4 py-2 rounded-lg border hover:bg-gray-50">

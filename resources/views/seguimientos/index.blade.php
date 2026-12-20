@@ -129,7 +129,7 @@
                             @if($seg->requiere_respuesta && !$seg->respondido)
                                 <form method="POST" action="{{ route('seguimientos.responder', $seg) }}">
                                     @csrf @method('PATCH')
-                                    <button class="text-xs text-green-600 hover:text-green-800 font-medium border border-green-300 rounded px-2 py-0.5">
+                                    <button class="text-xs text-brand-700 hover:text-brand-900 font-medium border border-brand-600 rounded px-2 py-0.5">
                                         <i class="fas fa-check mr-1"></i>Responder
                                     </button>
                                 </form>

@@ -39,7 +39,7 @@
                     <td class="px-4 py-3">
                         <div class="flex items-center gap-2">
                             @if(auth()->user()->puede('seguimientos', 'crear'))
-                            <a href="{{ route('seguimientos.index', ['nuevo' => 1, 'expediente_id' => $exp->id]) }}" class="text-xs text-green-600 hover:underline">+ Agregar</a>
+                            <a href="{{ route('seguimientos.index', ['nuevo' => 1, 'expediente_id' => $exp->id]) }}" class="text-xs text-brand-700 hover:underline">+ Agregar</a>
                             @endif
                             <a href="{{ route('seguimientos.historial', $exp) }}" class="text-xs text-brand-700 hover:underline">Ver historial</a>
                         </div>

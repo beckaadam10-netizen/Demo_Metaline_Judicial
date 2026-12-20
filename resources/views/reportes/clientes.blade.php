@@ -73,7 +73,7 @@
         <i class="fas fa-times"></i> Limpiar
     </a>
     <a href="{{ route('reportes.clientes.pdf', request()->query()) }}"
-       class="ml-auto bg-red-700 hover:bg-red-800 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2">
+       class="ml-auto bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg text-sm flex items-center gap-2">
         <i class="fas fa-file-pdf"></i> Descargar PDF
     </a>
 </form>

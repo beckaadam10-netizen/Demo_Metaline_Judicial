@@ -466,7 +466,7 @@
                 </label>
 
                 <div class="flex gap-3 pt-2">
-                    <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg font-medium">
+                    <button type="submit" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2 rounded-lg font-medium">
                         <i class="fas fa-right-left mr-1"></i> Cambiar estado
                     </button>
                     <button type="button" onclick="cerrarModal('modal-tramite-estado-{{ $tra->id }}')"
