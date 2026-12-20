@@ -1,0 +1,11 @@
+# Solo se publica la carpeta public/. Todo lo demás (código, .env, .git) queda
+# fuera de alcance, porque cualquier URL se busca dentro de public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Sin mod_rewrite no hay forma de protegerlo: se bloquea todo.
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
